@@ -98,7 +98,16 @@ coverage.xml
 
 # Large API response files
 openapi-spec*.json
-# Output files
-output/*.json
-output/*.csv
-output/*.txt
+# Output artifacts
+output/
+
+# Data directories (generated)
+data/raw/
+data/cache/
+
+# Generated processed data files
+data/processed/processed_bounties.json
+data/processed/*_results.json
+
+# Keep curated seed file
+!data/processed/bounty_links.txt
